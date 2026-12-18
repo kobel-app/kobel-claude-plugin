@@ -1,0 +1,22 @@
+{
+  "name": "kobel",
+  "displayName": "Kobel",
+  "version": "1.0.0",
+  "description": "Connects Claude to the Kobel desktop app. You decide per file what Claude may do with your local files and connected apps like email and social media. Everything runs on your computer.",
+  "author": {
+    "name": "Amoria Studio",
+    "email": "hello@kobel.app",
+    "url": "https://kobel.app/en/"
+  },
+  "homepage": "https://kobel.app/en/",
+  "license": "MIT",
+  "keywords": [
+    "files",
+    "permissions",
+    "local",
+    "desktop",
+    "email",
+    "social-media",
+    "privacy"
+  ]
+}
