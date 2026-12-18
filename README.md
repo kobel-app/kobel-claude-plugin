@@ -49,7 +49,7 @@ The launcher runs in Cowork (when the session runs on your computer) and in Clau
 
 - Email: hello@kobel.app
 - Website: https://kobel.app/en/
-- Documentation: https://github.com/Kobel123/kobel-mcp
+- Documentation: https://github.com/kobel-app/kobel-mcp
 
 ## License
 
