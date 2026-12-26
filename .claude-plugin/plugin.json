@@ -1,8 +1,8 @@
 {
   "name": "kobel",
   "displayName": "Kobel",
-  "version": "1.0.0",
-  "description": "Connects Claude to the Kobel desktop app. You decide per file what Claude may do with your local files and connected apps like email and social media. Everything runs on your computer.",
+  "version": "1.0.1",
+  "description": "Connects Claude to the Kobel desktop app. Read, write, delete, move, and search local files. Send emails and post to social media through connected apps. Kobel runs on your computer; file content shared with Claude is processed by Anthropic.",
   "author": {
     "name": "Amoria Studio",
     "email": "hello@kobel.app",
@@ -16,7 +16,6 @@
     "local",
     "desktop",
     "email",
-    "social-media",
-    "privacy"
+    "social-media"
   ]
 }
