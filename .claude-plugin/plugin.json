@@ -1,8 +1,9 @@
 {
   "name": "kobel",
   "displayName": "Kobel",
-  "version": "1.0.2",
-  "description": "Connects Claude to the Kobel desktop app. Read, write, delete, move, and search local files. Send emails and post to social media through connected apps. Kobel runs on your computer; file content shared with Claude is processed by Anthropic.",
+  "version": "1.0.3",
+  "description": "Connects Claude to the Kobel desktop app. Read, write, create, delete, move, rename, copy and search local files. Sort and organize folders. Read receipts and extract key data. Create, resize, crop, rotate and combine images. Edit videos and extract frames. Send emails. Post to Instagram, Facebook, LinkedIn, TikTok and Telegram. Check which files and apps are shared and flag risky permissions. Kobel runs on your computer; file content shared with Claude is processed by Anthropic.",
+  "privacy_policy_url": "https://github.com/kobel-app/kobel-claude-plugin/blob/main/PRIVACY.md",
   "author": {
     "name": "Amoria Studio",
     "email": "hello@kobel.app",
@@ -10,13 +11,5 @@
   },
   "homepage": "https://kobel.app/en/",
   "license": "MIT",
-  "keywords": [
-    "files",
-    "permissions",
-    "local",
-    "desktop",
-    "email",
-    "social-media"
-  ]
+  "keywords": ["files", "permissions", "local", "desktop", "email", "social-media", "images", "receipts", "organize"]
 }
-
